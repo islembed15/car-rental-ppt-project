@@ -1,0 +1,6 @@
+plate_number,car_type,brand,model,year,daily_rate,garage_name
+BAD-001,economy,Volkswagen,Polo,abc,30.00,Berlin Mitte
+BAD-002,truck,MAN,TGX,2020,90.00,Berlin Mitte
+BAD-003,suv,Kia,Sportage,2022,50.00,Atlantis Garage
+BAD-004,luxury,Audi,A8,2023,-10,Hamburg Hafen
+OK-0001,economy,Škoda,Fabia,2021,27.00,Hamburg Hafen

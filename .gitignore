@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Secrets
+.env
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Local databases and generated exports
+*.db
+backend/exports/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Planning / plan files (kept locally, not pushed)
+planning/

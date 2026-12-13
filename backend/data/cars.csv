@@ -1,0 +1,13 @@
+plate_number,car_type,brand,model,year,daily_rate,garage_name
+B-CR 101,economy,Volkswagen,Golf,2022,39.00,Berlin Mitte
+B-CR 102,economy,Opel,Corsa,2023,35.00,Berlin Mitte
+B-CR 201,suv,Volkswagen,Tiguan,2022,59.00,Berlin Mitte
+B-CR 202,suv,BMW,X3,2021,69.00,Berlin Mitte
+B-CR 301,luxury,Mercedes-Benz,E-Klasse,2024,129.00,Berlin Mitte
+M-CR 101,economy,Seat,Ibiza,2021,33.00,München Zentrum
+M-CR 201,suv,Audi,Q5,2023,72.00,München Zentrum
+M-CR 301,luxury,BMW,7er,2023,149.00,München Zentrum
+HH-CR 101,economy,Ford,Fiesta,2020,31.00,Hamburg Hafen
+HH-CR 201,suv,Škoda,Kodiaq,2022,62.00,Hamburg Hafen
+HH-CR 301,luxury,Porsche,Panamera,2022,189.00,Hamburg Hafen
+F-CR 101,economy,Renault,Clio,2022,34.00,Frankfurt Flughafen

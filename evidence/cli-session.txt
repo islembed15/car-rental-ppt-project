@@ -1,0 +1,243 @@
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: Tip: import garages before cars, because cars refer to garages by name.
+What to import (garages/fleet/customers): CSV file path [data/garages.csv]:   Imported: 4
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: Tip: import garages before cars, because cars refer to garages by name.
+What to import (garages/fleet/customers): CSV file path [data/cars.csv]:   Imported: 12
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: Tip: import garages before cars, because cars refer to garages by name.
+What to import (garages/fleet/customers): CSV file path [data/customers.csv]:   Imported: 5
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: Tip: import garages before cars, because cars refer to garages by name.
+What to import (garages/fleet/customers): CSV file path [data/cars.csv]:   Imported: 1
+  Rejected row 2: year 'abc' is not a whole number
+  Rejected row 3: unknown car_type 'truck' (expected one of: economy, suv, luxury)
+  Rejected row 4: garage 'Atlantis Garage' does not exist
+  Rejected row 5: daily_rate must be greater than 0
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option:   #1 Anna Schmidt <anna.schmidt@example.com>
+  #4 Jonas Fischer <jonas.fischer@example.com>
+  #5 Lea Wagner <lea.wagner@example.com>
+  #2 Lukas Müller <lukas.mueller@example.com>
+  #3 Sophie Weber <sophie.weber@example.com>
+Customer id: Pickup garage:
+  #1   Berlin Mitte, Friedrichstraße 120 (Berlin) 5/6  [space]
+  #4   Frankfurt Flughafen, Flughafenstraße 12 (Hessen) 1/1  [FULL]
+  #3   Hamburg Hafen, Am Sandtorkai 30 (Hamburg) 4/5  [space]
+  #2   München Zentrum, Sonnenstraße 15 (Bayern) 3/4  [space]
+Pickup garage id: Available cars in this garage:
+  #1   [Economy] Volkswagen Golf 2022 (B-CR 101) 39.00 €/day - available  @ Berlin Mitte
+  #2   [Economy] Opel Corsa 2023 (B-CR 102) 35.00 €/day - available  @ Berlin Mitte
+  #3   [SUV] Volkswagen Tiguan 2022 (B-CR 201) 59.00 €/day - available  @ Berlin Mitte
+  #4   [SUV] BMW X3 2021 (B-CR 202) 69.00 €/day - available  @ Berlin Mitte
+  #5   [Luxury] Mercedes-Benz E-Klasse 2024 (B-CR 301) 129.00 €/day - available  @ Berlin Mitte
+Car id: Return garage (any garage; Enter = same as pickup):
+  #1   Berlin Mitte, Friedrichstraße 120 (Berlin) 5/6  [space]
+  #4   Frankfurt Flughafen, Flughafenstraße 12 (Hessen) 1/1  [FULL]
+  #3   Hamburg Hafen, Am Sandtorkai 30 (Hamburg) 4/5  [space]
+  #2   München Zentrum, Sonnenstraße 15 (Bayern) 3/4  [space]
+Return garage id [1]: Start date [2026-12-09]: Expected return date (YYYY-MM-DD): 
+  Days:         3
+  Base price:   117.00 €
+  One-way fee:  50.00 €
+  Total:        167.00 €
+Confirm rental? (y/n): Rental created: Rental #1: B-CR 101 for Anna Schmidt, 2026-12-09 -> 2026-12-12, Berlin Mitte -> München Zentrum (active)
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option:   #1 Anna Schmidt <anna.schmidt@example.com>
+  #4 Jonas Fischer <jonas.fischer@example.com>
+  #5 Lea Wagner <lea.wagner@example.com>
+  #2 Lukas Müller <lukas.mueller@example.com>
+  #3 Sophie Weber <sophie.weber@example.com>
+Customer id: Pickup garage:
+  #1   Berlin Mitte, Friedrichstraße 120 (Berlin) 5/6  [space]
+  #4   Frankfurt Flughafen, Flughafenstraße 12 (Hessen) 1/1  [FULL]
+  #3   Hamburg Hafen, Am Sandtorkai 30 (Hamburg) 4/5  [space]
+  #2   München Zentrum, Sonnenstraße 15 (Bayern) 3/4  [space]
+Pickup garage id: Available cars in this garage:
+  #2   [Economy] Opel Corsa 2023 (B-CR 102) 35.00 €/day - available  @ Berlin Mitte
+  #3   [SUV] Volkswagen Tiguan 2022 (B-CR 201) 59.00 €/day - available  @ Berlin Mitte
+  #4   [SUV] BMW X3 2021 (B-CR 202) 69.00 €/day - available  @ Berlin Mitte
+  #5   [Luxury] Mercedes-Benz E-Klasse 2024 (B-CR 301) 129.00 €/day - available  @ Berlin Mitte
+Car id: Return garage (any garage; Enter = same as pickup):
+  #1   Berlin Mitte, Friedrichstraße 120 (Berlin) 5/6  [space]
+  #4   Frankfurt Flughafen, Flughafenstraße 12 (Hessen) 1/1  [FULL]
+  #3   Hamburg Hafen, Am Sandtorkai 30 (Hamburg) 4/5  [space]
+  #2   München Zentrum, Sonnenstraße 15 (Bayern) 3/4  [space]
+Return garage id [1]: Start date [2026-12-09]: Expected return date (YYYY-MM-DD): 
+  Days:         3
+  Base price:   222.00 €
+  One-way fee:  50.00 €
+  Total:        272.00 €
+Confirm rental? (y/n): Rental created: Rental #2: B-CR 201 for Lukas Müller, 2026-12-09 -> 2026-12-12, Berlin Mitte -> Frankfurt Flughafen (active)
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option:   Rental #2: B-CR 201 for Lukas Müller, 2026-12-09 -> 2026-12-12, Berlin Mitte -> Frankfurt Flughafen (active)
+  Rental #1: B-CR 101 for Anna Schmidt, 2026-12-09 -> 2026-12-12, Berlin Mitte -> München Zentrum (active)
+Rental id: Planned return garage: München Zentrum, Sonnenstraße 15 (Bayern) 3/4
+Return to a different garage? (y/n): Return date [2026-12-09]: 
+------------- RECEIPT -------------
+  Rental #1  Anna Schmidt
+  Car:          Volkswagen Golf (B-CR 101)
+  Dates:        2026-12-09 -> 2026-12-12 (planned 2026-12-12)
+  Route:        Berlin Mitte -> München Zentrum
+  Base price:   117.00 €
+  Late fee:     0.00 €
+  One-way fee:  50.00 €
+  TOTAL:        167.00 €
+  Car is now at München Zentrum, Sonnenstraße 15 (Bayern) 4/4
+-----------------------------------
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option:   Rental #2: B-CR 201 for Lukas Müller, 2026-12-09 -> 2026-12-12, Berlin Mitte -> Frankfurt Flughafen (active)
+Rental id: Planned return garage: Frankfurt Flughafen, Flughafenstraße 12 (Hessen) 1/1
+Return to a different garage? (y/n): Garages that can take the car back:
+  #1   Berlin Mitte (Berlin) 4/6  one-way fee: 0.00 €
+  #3   Hamburg Hafen (Hamburg) 4/5  one-way fee: 50.00 €
+Return garage id: Return date [2026-12-09]: 
+------------- RECEIPT -------------
+  Rental #2  Lukas Müller
+  Car:          Volkswagen Tiguan (B-CR 201)
+  Dates:        2026-12-09 -> 2026-12-14 (planned 2026-12-12)
+  Route:        Berlin Mitte -> Hamburg Hafen
+  Base price:   222.00 €
+  Late fee:     177.00 €
+  One-way fee:  50.00 €
+  TOTAL:        449.00 €
+  Car is now at Hamburg Hafen, Am Sandtorkai 30 (Hamburg) 5/5
+-----------------------------------
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: 
+==== Report ====
+  total_revenue: 616.00 €
+  total_rentals: 2
+  active_rentals_count: 0
+  most_rented_car: Volkswagen Tiguan (B-CR 201)
+  cars_per_garage:
+    Berlin Mitte: 3
+    Frankfurt Flughafen: 1
+    Hamburg Hafen: 5
+    München Zentrum: 4
+  one_way_rentals_count: 2
+  one_way_revenue: 100.00 €
+  most_popular_pickup_garage: Berlin Mitte
+  most_popular_return_garage: Hamburg Hafen
+
+==== QuickRent ====
+ 1. List garages
+ 2. Add garage
+ 3. Add car
+ 4. Register customer
+ 5. Search available cars (by garage / state / type / max price)
+ 6. Rent a car
+ 7. Return a car
+ 8. Show report
+ 9. Export data to CSV
+10. Import data from CSV
+ 0. Exit
+Choose an option: Goodbye!
